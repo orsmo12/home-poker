@@ -4,7 +4,7 @@
 
 **Live:** https://home-poker-il.netlify.app · **[עברית](README.he.md)**
 
-<p align="center"><a href="https://home-poker-il.netlify.app"><img src="docs/demo.gif" width="820" alt="Home Poker demo: a re-buy at the table, the chip count, the settlement and personal stats"></a></p>
+<p align="center"><a href="https://home-poker-il.netlify.app"><img src="docs/demo.gif" width="680" alt="Home Poker demo: a re-buy at the table, the chip count, the settlement and personal stats"></a></p>
 
 <sub>Recorded from the real app with sample players. The interface is in Hebrew.</sub>
 

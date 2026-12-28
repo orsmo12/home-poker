@@ -6,7 +6,7 @@
 
 **באוויר:** https://home-poker-il.netlify.app · **[English](README.md)**
 
-<p align="center"><img src="docs/demo.gif" width="820" alt="הדגמה: קנייה נוספת בשולחן, ספירת צ'יפים, סליקה וסטטיסטיקה אישית"></p>
+<p align="center"><img src="docs/demo.gif" width="680" alt="הדגמה: קנייה נוספת בשולחן, ספירת צ'יפים, סליקה וסטטיסטיקה אישית"></p>
 
 ---
 
