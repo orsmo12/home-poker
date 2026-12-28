@@ -6,8 +6,6 @@
 
 <p align="center"><a href="https://home-poker-il.netlify.app"><img src="docs/demo.gif" width="820" alt="Home Poker demo: a re-buy at the table, the chip count, the settlement and personal stats"></a></p>
 
-<p align="center"><b><a href="docs/video.mp4">▶ Watch the 40-second video</a></b> (Hebrew, with sound)</p>
-
 <sub>Recorded from the real app with sample players. The interface is in Hebrew.</sub>
 
 ---
