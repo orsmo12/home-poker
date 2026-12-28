@@ -4,6 +4,10 @@
 
 **Live:** https://home-poker-il.netlify.app · **[עברית](README.he.md)**
 
+<p align="center"><a href="https://home-poker-il.netlify.app"><img src="docs/demo.gif" width="820" alt="Home Poker demo: a re-buy at the table, the chip count, the settlement and personal stats"></a></p>
+
+<sub>Recorded from the real app with sample players. The interface is in Hebrew.</sub>
+
 ---
 
 Home Poker is an offline-first Progressive Web App for running home poker nights between friends. It tracks buy-ins and re-buys, checks the chip count, works out who pays whom with as few transfers as possible, streams the table live to friends who aren't there, and builds each player's long-term stats. Hebrew-first, right-to-left, designed for phones.
